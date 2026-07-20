@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FEBRIAN — Penggiat & Junior Di Programming</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAVIGASI ============ -->
+<header class="topnav" id="topnav">
+  <a href="#beranda" class="brand">FEBRIAN<span class="brand-dot">·</span></a>
+  <nav class="nav-links" id="navLinks">
+    <span class="nav-indicator" id="navIndicator"></span>
+    <a href="#beranda" class="nav-link active" data-section="beranda">Beranda</a>
+    <a href="#tentang" class="nav-link" data-section="tentang">Tentang</a>
+    <a href="#keahlian" class="nav-link" data-section="keahlian">Keahlian</a>
+    <a href="#proyek" class="nav-link" data-section="proyek">Proyek</a>
+    <a href="#kontak" class="nav-link" data-section="kontak">Kontak</a>
+  </nav>
+  <a href="#kontak" class="nav-cta">Mari Bicara</a>
+  <button class="nav-burger" id="navBurger" aria-label="Buka menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ============ HERO / HEADER ============ -->
+<section class="hero" id="beranda">
+  <div class="hero-field" id="parallaxField">
+    <div class="orbit-ring ring-a" data-speed="0.12"></div>
+    <div class="orbit-ring ring-b" data-speed="0.22"></div>
+    <div class="dot-grid" data-speed="0.06"></div>
+    <span class="float-tag tag-1" data-speed="0.18">UI/UX</span>
+    <span class="float-tag tag-2" data-speed="0.28">Front-End</span>
+    <span class="float-tag tag-3" data-speed="0.15">Brand</span>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Portofolio Pribadi — 2026</p>
+      <h1 class="hero-name">FEBRIAN</h1>
+      <p class="hero-slogan">Merancang antarmuka yang bercerita,<br>membangun produk yang terasa hidup.</p>
+      <div class="hero-actions">
+        <a href="mailto:u.can.call.me.febrian@gmail.com?subject=Halo%20Bro%2C%20mari%20berdiskusi" class="btn-primary">
+          <span>Hubungi Saya</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#proyek" class="btn-ghost">Lihat Proyek</a>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap" id="photoWrap">
+      <div class="photo-orbit"></div>
+      <div class="photo-frame">
+        <div class="photo-placeholder" aria-label="Foto profil FEBRIAN">
+          <span>RIAN</span>
+        </div>
+      </div>
+      <div class="photo-badge">
+        <span class="badge-dot"></span> Tersedia untuk proyek baru
+      </div>
+    </div>
+  </div>
+
+  <a href="#tentang" class="scroll-cue">
+    <span>Gulir</span>
+    <div class="scroll-line"><div class="scroll-line-fill"></div></div>
+  </a>
+</section>
+
+<!-- ============ TENTANG ============ -->
+<section class="section about" id="tentang">
+  <div class="section-head">
+    <p class="eyebrow">01 · Tentang</p>
+    <h2>Sedikit cerita tentang saya</h2>
+  </div>
+  <div class="about-grid">
+    <p class="about-text reveal">
+      Saya seorang desainer dan pengembang front-end yang percaya bahwa detail kecil membentuk
+      kesan besar. Selama lebih dari empat tahun, saya membantu tim rintisan dan agensi kreatif
+      menerjemahkan ide menjadi antarmuka yang rapi, cepat, dan nyaman digunakan — mulai dari
+      sketsa di kertas hingga baris kode terakhir yang di-deploy.
+    </p>
+    <div class="about-stats reveal">
+      <div class="stat">
+        <span class="stat-num">40+</span>
+        <span class="stat-label">Proyek Selesai</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">4th</span>
+        <span class="stat-label">Pengalaman</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">12</span>
+        <span class="stat-label">Klien Berulang</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEAHLIAN ============ -->
+<section class="section skills" id="keahlian">
+  <div class="section-head">
+    <p class="eyebrow">02 · Keahlian</p>
+    <h2>Perangkat yang saya andalkan</h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal">
+      <span class="skill-icon">◐</span>
+      <h3>Desain Antarmuka</h3>
+      <p>Figma, sistem desain, prototipe interaktif, dan riset pengguna ringan.</p>
+    </div>
+    <div class="skill-card reveal">
+      <span class="skill-icon">◑</span>
+      <h3>Front-End</h3>
+      <p>HTML, CSS, JavaScript, animasi berbasis scroll, dan performa web.</p>
+    </div>
+    <div class="skill-card reveal">
+      <span class="skill-icon">◒</span>
+      <h3>Identitas Visual</h3>
+      <p>Tipografi, palet warna, serta aset brand untuk produk digital.</p>
+    </div>
+    <div class="skill-card reveal">
+      <span class="skill-icon">◓</span>
+      <h3>Kolaborasi</h3>
+      <p>Bekerja rapi bersama tim produk, menerjemahkan brief jadi solusi nyata.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROYEK ============ -->
+<section class="section projects" id="proyek">
+  <div class="section-head">
+    <p class="eyebrow">03 · Proyek</p>
+    <h2>Karya yang pernah saya buat</h2>
+  </div>
+  <div class="project-list">
+    <article class="project-row reveal">
+      <div class="project-visual pv-1"></div>
+      <div class="project-info">
+        <h3>Nirmala — Aplikasi Jurnal Harian</h3>
+        <p>Desain dan pengembangan aplikasi jurnal minimalis dengan fokus pada ketenangan visual.</p>
+        <div class="project-tags"><span>Figma</span><span>React</span><span>Mobile</span></div>
+      </div>
+    </article>
+    <article class="project-row reveal">
+      <div class="project-visual pv-2"></div>
+      <div class="project-info">
+        <h3>Warung Kita — Platform UMKM</h3>
+        <p>Landing page dan dasbor sederhana untuk membantu pedagang lokal berjualan daring.</p>
+        <div class="project-tags"><span>Web</span><span>UI Kit</span><span>Branding</span></div>
+      </div>
+    </article>
+    <article class="project-row reveal">
+      <div class="project-visual pv-3"></div>
+      <div class="project-info">
+        <h3>Kilau — Situs Portofolio Fotografer</h3>
+        <p>Galeri interaktif dengan transisi halus dan tata letak yang mengikuti komposisi foto.</p>
+        <div class="project-tags"><span>Animasi</span><span>Galeri</span><span>Web</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ KONTAK ============ -->
+<section class="section contact" id="kontak">
+  <div class="contact-inner">
+    <p class="eyebrow">04 · Kontak</p>
+    <h2>Punya ide proyek? <br>Mari kita wujudkan.</h2>
+    <p class="contact-sub">Kirim pesan singkat, saya biasanya membalas dalam 1×24 jam.</p>
+    <div class="hero-actions">
+      <a href="mailto:u.can.call.me.febrian@gmail.com?subject=Halo%20Bro%2C%20mari%20berdiskusi" class="btn-primary">
+        <span>Kirim Email</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/febri-ansyah-795473268/" target="_blank" rel="noopener" class="btn-ghost">LinkedIn</a>
+      <a href="https://github.com/Febr14nsyah" target="_blank" rel="noopener" class="btn-ghost">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>© 2026 FEBRIAN. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
